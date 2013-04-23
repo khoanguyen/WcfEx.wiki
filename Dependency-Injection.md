@@ -138,6 +138,31 @@ Below is example of NinjectResolverFactory, in this example I keep only 1 single
                 return _singleton;
             }
         }
+
+        
+    }
+
+The above factory also binds the IStringProvider interface to StringProvider class. Here is the implementation of StringProvider
+
+    using System;
+    using System.Collections.Generic;
+    using System.Linq;
+    using System.Web;
+
+    namespace WcfService1
+    {
+        public interface IStringProvider
+        {
+            string Hello();
+        }
+
+        public class StringProvider : IStringProvider
+        {
+            public string Hello()
+            {
+                return "Hello";
+            }
+        }
     }
 
 #### Apply dependency injection configuration
@@ -166,3 +191,33 @@ Go to app.config or web.config file and apply the following configuration
     </system.serviceModel>
     ...
 
+#### Now try it
+
+I created a Service class as below
+
+    using System;
+    using System.Collections.Generic;
+    using System.Linq;
+    using System.Net;
+    using System.Runtime.Serialization;
+    using System.ServiceModel;
+    using System.ServiceModel.Web;
+    using System.Text;
+    using Ninject;
+
+    namespace WcfService1
+    {
+        [ServiceBehavior(InstanceContextMode = InstanceContextMode.Single)]
+        public class Service1 : IService1
+        {
+            [Inject]        
+            public IStringProvider StringProvider { get; set; }
+        
+            public string GetData()
+            {
+                return StringProvider.Hello();
+            }
+        }
+    }
+
+The StringProvider now is injected by the NinjectDependencyResolver.
