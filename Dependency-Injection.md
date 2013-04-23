@@ -1,6 +1,6 @@
 ## Something that you should know
 
-WcfExt provides another way to do Dependency Inject on WCF Service beside using InstanceProvider as described at http://msdn.microsoft.com/en-us/library/vstudio/hh323725(v=vs.100).aspx
+WcfExt provides another way to do Dependency Injection on WCF Service beside using InstanceProvider as described at http://msdn.microsoft.com/en-us/library/vstudio/hh323725(v=vs.100).aspx
 
 I tried the InstanceProvider and discovered that when we use Single InstanceContextMode 
 
