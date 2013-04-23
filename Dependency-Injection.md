@@ -60,7 +60,7 @@ Why Opened event ? Because it fired error and said that Service Instance can onl
 
 ## How to apply Dependency Injection on WCF Service
 
-#### Create and Dependency Resolver
+#### Create a Dependency Resolver
 
 You need a Dependency resolver by implement **WcfExt.DependencyInjection.IDependencyResolver** interface. Below is an example of implementing that interface with Ninject
 
@@ -108,7 +108,7 @@ You need a Dependency resolver by implement **WcfExt.DependencyInjection.IDepend
         }
     }
 
-#### Create DependencyResolver Factory
+#### Create a DependencyResolver Factory
 
 Dependency Resolver factory provides the Dependency resolver instance to the InstanceContextInitializer. The benefits of the factory pattern here is that you will have a chance to customize the creation of resolver and you can keep a single instance of resolver if you want. The Dependency Resolver factory should implement **WcfExt.DependencyInjection.IDependencyResolverFactory** interface.
 
