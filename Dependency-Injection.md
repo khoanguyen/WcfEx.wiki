@@ -58,7 +58,7 @@ Because of that I chose a different point to do the DI, it is at **InstanceConte
 
 Why Opened event ? Because it fired error and said that Service Instance can only be used after opened when I try to call GetServiceInstance during initialization. Anyway, it worked well with Single mode.
 
-## How to apply Dependency Injection of WCF Service
+## How to apply Dependency Injection on WCF Service
 
 #### Create and Dependency Resolver
 
