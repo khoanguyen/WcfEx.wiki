@@ -141,4 +141,4 @@ You may working on an ASP.NET application and using a MembershipProvider for you
 
 #### That's it
 
-I have implement BasicWebHttpAthorizationManager which allows me using Basic Authentication on my REST services.
+I have implement BasicWebHttpAthorizationManager which allows me using Basic Authentication on my REST services. Check it [here](https://github.com/khoanguyen/WcfEx/wiki/Basic-Authentication-for-WebHttpBinding)
