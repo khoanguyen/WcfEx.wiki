@@ -103,6 +103,7 @@ You can use an UserNamePassword validator for checking client credential. Create
     }
 
 You should raise an exception when authentication fail.
+
 Next, configure the application config file as following
 
     <system.serviceModel>
