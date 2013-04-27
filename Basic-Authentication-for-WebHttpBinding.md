@@ -2,7 +2,7 @@ Derived from CustomAuthorizationManager, **WcfExt.Authentication.BasicWebHttpAut
 
 ## Usage
 
-There is already **BasicHttpCredentialIssuer **class which for using with **BasicWebHttpAuthorizationManager** you don't need a custom Credential issuer.
+There is already **BasicHttpCredentialIssuer** class which for using with **BasicWebHttpAuthorizationManager** you don't need a custom Credential issuer.
 
 But you still need UserNamePassword validator or MembershipProvider. Check [Custom Authentication](https://github.com/khoanguyen/WcfEx/wiki/Custom-Authentication)
 
