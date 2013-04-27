@@ -132,7 +132,7 @@ You may working on an ASP.NET application and using a MembershipProvider for you
         <serviceBehaviors>
           <behavior>
             <serviceAuthorization serviceAuthorizationManagerType="WcfExt.Authentication.CustomAuthorizationManager, WcfExt" />
-            <customAuthentication provider="Validator" userCredentialIssuerType="Your.Custom.Credential.Issuer,YourAssembly" membershipProviderName="YourMemebershipProviderName" />
+            <customAuthentication provider="Membership" userCredentialIssuerType="Your.Custom.Credential.Issuer,YourAssembly" membershipProviderName="YourMemebershipProviderName" />
             ...
           </behavior>
         ...
