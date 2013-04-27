@@ -15,7 +15,7 @@ Configure your web.config or app.config file as following:
         <serviceBehaviors>
           <behavior>
             <serviceAuthorization serviceAuthorizationManagerType="WcfExt.Authentication.BasicWebHttpAuthorizationManager, WcfExt" />
-            <customAuthentication provider="Validator" usernamePasswordValidatorType="RestService.Infrastructure.Authentication.FriendServiceValidator, RestService" />
+            <customAuthentication provider="Validator" usernamePasswordValidatorType="Your.Custom.Validator, YourAssembly" />
             ...
           </behavior>
         ...
