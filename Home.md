@@ -4,4 +4,4 @@ Welcome to the WcfExt wiki!
 
 [Custom Authentication](https://github.com/khoanguyen/WcfEx/wiki/Custom-Authentication)
 
-I am building the documentation, so sorry if you don't find the manual at the moment. Will update later.
+[Basic Authentication for WCF REST service](https://github.com/khoanguyen/WcfEx/wiki/Basic-Authentication-for-WebHttpBinding)
