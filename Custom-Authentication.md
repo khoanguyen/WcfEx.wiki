@@ -140,3 +140,5 @@ You may working on an ASP.NET application and using a MembershipProvider for you
     <system.serviceModel>
 
 #### That's it
+
+I have implement BasicWebHttpAthorizationManager which allows me using Basic Authentication on my REST services.
