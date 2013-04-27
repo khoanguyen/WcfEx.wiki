@@ -29,7 +29,7 @@ Checking project's application config file (web.config or app.config), you will 
 
 WcfExt provides the following classes and interfaces
  - **CustomAuthorizationManager** class 
- - **IUserCredentialIssuer ** interface
+ - **IUserCredentialIssuer** interface
  - **UserCredential** class
  - **CustomServiceAuthenticationBehavior** class
 
