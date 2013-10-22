@@ -1,3 +1,5 @@
+#H1 Title
+
 ## Something that you should know
 
 WcfExt provides another way to do Dependency Injection on WCF Service beside using InstanceProvider as described at http://msdn.microsoft.com/en-us/library/vstudio/hh323725(v=vs.100).aspx
