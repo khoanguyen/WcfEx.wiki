@@ -33,9 +33,9 @@ WcfExt provides the following classes and interfaces
  - **UserCredential** class
  - **CustomServiceAuthenticationBehavior** class
 
-**CustomAuthorizationManager** is the heart of of the service authentication. It intercept the early phase of a WCF service request and then invoke the **IUserCredentialIssuer** to check the client's credential, the return of the credential issuer is an **UserCredential** object. Depending on the Custom Authentication configurations, it will validate client's credential against a **UserNamePasswordValidator** or a **MembershipProvider**. 
+**CustomAuthorizationManager** is the heart of of the service authentication. It intercepts the early phase of a WCF service request and then invokes the **IUserCredentialIssuer** to get the client's credential, the returned value of the credential issuer is an **UserCredential** object. Depending on the Custom Authentication configurations, it will validate retrieved UserCredential against a **UserNamePasswordValidator** or a **MembershipProvider**. 
 
-**IUserCredentialIssuer** interface allows developer implementing a credential issuer in order to integrate with CustomAuthorizationManager. The issuer reads the incoming message and looks for the client's credential their, the credential include a pair of UserName and Password, after that it returns an UserCredential object to CustomAuthorizationManager. **WcfExt.Authentication.BasicWebHttpCredentialIssuer** is an concrete implementation of this interface for reading the Authorization header from HTTP message.
+**IUserCredentialIssuer** interface allows developer implementing a credential issuer in order to integrate with CustomAuthorizationManager. The issuer reads the incoming message for extracting the client's credential, the credential include a pair of UserName and Password, after that it returns an UserCredential object to CustomAuthorizationManager. **WcfExt.Authentication.BasicWebHttpCredentialIssuer** is an concrete implementation of this interface for reading the Authorization header from HTTP message.
 
 **UserCredential** is just an Data object with 2 properties Username and Password
 
@@ -43,7 +43,7 @@ WcfExt provides the following classes and interfaces
 
 
 
-**_Note_** : You may wonder why it has the name CustomAuthorizationManager but not the CustomAuthentication Manager. We have 2 config elements in service behavior config **<seviceAuthenticationManager>** and **<serviceAuthorization>**. In the beginning, I used the ServiceAuthenticationManager, when authentication failed I tried to throw a WebFaultException with 401 but the client received 400, I don't know the reason, researching a way to solve this, then maybe in later release it will be CustomAuthenticationManager. And I move the whole thing to Service Authorization, it may not the right place to put the authentication but it solved my problem at the moment.
+**_Note_** : You may wonder why it has the name CustomAuthorizationManager but not the CustomAuthenticationManager. We have 2 config elements in service behavior config **<seviceAuthenticationManager>** and **<serviceAuthorization>**. In the beginning, I used the ServiceAuthenticationManager, when authentication failed I tried to throw a WebFaultException with 401 but the client received 400, I don't know the reason, researching a way to solve this, then maybe in later release it will be CustomAuthenticationManager. And I move the whole thing to Service Authorization, it may not the right place to put the authentication but it solved my problem at the moment.
 
 ## Using Custom Authentication
 
