@@ -43,7 +43,7 @@ WcfExt provides the following classes and interfaces
 
 
 
-**_Note_** : You may wonder why it has the name CustomAuthorizationManager but not the CustomAuthenticationManager. We have 2 config elements in service behavior config **<seviceAuthenticationManager>** and **<serviceAuthorization>**. In the beginning, I used the ServiceAuthenticationManager, when authentication failed I tried to throw a WebFaultException with 401 but the client received 400, I don't know the reason, researching a way to solve this, then maybe in later release it will be CustomAuthenticationManager. And I move the whole thing to Service Authorization, it may not the right place to put the authentication but it solved my problem at the moment.
+**_Note_** : You may wonder why it has the name CustomAuthorizationManager but not the CustomAuthenticationManager. We have 2 config elements in service behavior config **seviceAuthenticationManager** and **serviceAuthorization**. In the beginning, I used the ServiceAuthenticationManager, when authentication failed I tried to throw a WebFaultException with 401 but the client received 400, I don't know the reason, researching a way to solve this, then maybe in later release it will be CustomAuthenticationManager. And I move the whole thing to Service Authorization, it may not the right place to put the authentication but it solved my problem at the moment.
 
 ## Using Custom Authentication
 
